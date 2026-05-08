@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Suresha C.S Portfolio</title>
+  <meta name="description" content="Explore Suresha C.S's projects including the Smart Biometric Seat Identification System built with Arduino and IoT.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 18px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--speed);
+      font-family: 'Inter', sans-serif;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: rgba(56,189,248,0.1);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .project-stack { font-family: 'Fira Code', monospace; }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">&lt;SCS /&gt;</div>
+  <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">&lt;<span>SCS</span> /&gt;</a>
+    <button class="navbar-toggler navbar-dark border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-tag justify-content-center">Portfolio</div>
+    <h1 class="section-title">My <span class="accent">Projects</span></h1>
+    <div class="divider"></div>
+    <p class="section-subtitle" style="margin-bottom:0;">Real-world systems built from scratch</p>
+  </div>
+</div>
+
+<section class="section-pad" style="padding-top:40px;">
+  <div class="container">
+
+    <!-- Filter Buttons -->
+    <div class="d-flex justify-content-center gap-2 flex-wrap mb-5 fade-up">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="iot">IoT</button>
+      <button class="filter-btn" data-filter="ai">AI/ML</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Project 1: Smart Biometric Seat Identification System -->
+      <div class="col-lg-8 project-item fade-up" data-category="iot">
+        <div class="project-card">
+          <!-- Top accent line handled by CSS -->
+          <div class="d-flex justify-content-between align-items-start mb-4">
+            <div class="project-icon">
+              <i class="fas fa-fingerprint"></i>
+            </div>
+            <span class="badge-year">2024 – 2025</span>
+          </div>
+
+          <h3>Smart Biometric Seat Identification System</h3>
+          <p style="font-size:0.87rem;line-height:1.8;color:var(--muted);">
+            IoT + Arduino system that identifies seat assignments using biometric fingerprint recognition. No external database required — LED indicators mapped directly to seat positions via Arduino EEPROM.
+          </p>
+
+          <!-- Feature bullets -->
+          <ul style="padding-left:18px;margin-bottom:20px;">
+            <li style="font-size:0.85rem;margin-bottom:8px;">Built a fingerprint-based seat detection system using Arduino UNO and R307 optical sensor</li>
+            <li style="font-size:0.85rem;margin-bottom:8px;">LED indicators mapped to each seat via Arduino EEPROM — no external database needed</li>
+            <li style="font-size:0.85rem;">Enrollment + verification phases implemented with Adafruit_Fingerprint library</li>
+          </ul>
+
+          <!-- Tech Stack -->
+          <div class="project-tags">
+            <span class="tech-badge">Arduino</span>
+            <span class="tech-badge">C++</span>
+            <span class="tech-badge">SoftwareSerial</span>
+            <span class="tech-badge">EEPROM</span>
+            <span class="tech-badge">Active Buzzer</span>
+            <span class="tech-badge">R307 Sensor</span>
+          </div>
+
+          <!-- Category tag -->
+          <div class="d-flex align-items-center gap-2 mt-auto">
+            <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 12px;background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.25);border-radius:20px;font-size:0.72rem;color:var(--accent-2);">
+              <i class="fas fa-microchip"></i> IoT / Hardware
+            </span>
+            <span style="font-size:0.75rem;color:var(--muted);font-family:'Fira Code',monospace;">
+              <i class="fas fa-info-circle me-1"></i>Developed independently
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- More Projects Note -->
+    <div class="text-center mt-5 fade-up">
+      <div style="display:inline-block;padding:24px 36px;background:rgba(17,17,17,0.7);border:1px dashed var(--border);border-radius:16px;max-width:500px;">
+        <i class="fas fa-folder-open mb-3" style="font-size:1.8rem;color:var(--accent);display:block;"></i>
+        <p style="font-size:0.88rem;margin-bottom:0;">More projects will be added as development continues. Currently building skills through the AI/ML internship at AIkshetra-Tech Solutions.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="footer-brand">&lt;SCS /&gt;</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy mb-0">&copy; 2026 Suresha C.S. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

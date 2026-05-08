@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suresha C.S — AI/ML Engineer Portfolio</title>
+  <meta name="description" content="Suresha C.S — Final-year BCA student and AI/ML Engineer from Tiptur, Karnataka. Skilled in Python, Machine Learning, and IoT systems.">
+  <meta name="keywords" content="Suresha CS, AI ML Engineer, Python Developer, BCA Portfolio, IoT, Machine Learning">
+  <link rel="canonical" href="index.html">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">&lt;SCS /&gt;</div>
+  <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">&lt;<span>SCS</span> /&gt;</a>
+    <button class="navbar-toggler navbar-dark border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+  <div class="hero-grid-bg"></div>
+  <canvas id="particles-canvas" style="position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
+
+  <!-- Ambient glows -->
+  <div class="ambient-glow" style="width:500px;height:500px;background:radial-gradient(circle,rgba(56,189,248,0.07),transparent);top:-100px;left:-150px;"></div>
+  <div class="ambient-glow" style="width:400px;height:400px;background:radial-gradient(circle,rgba(99,102,241,0.06),transparent);bottom:0;right:-100px;"></div>
+
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="row align-items-center g-5">
+      <!-- Text -->
+      <div class="col-lg-6 fade-up">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1 class="hero-name">Suresha C.S</h1>
+        <div class="hero-role"><span id="typing-text"></span></div>
+        <p class="hero-bio">
+          Final-year BCA student with hands-on experience in Python, Machine Learning, and IoT systems. Seeking an entry-level AI/ML Engineer role where I can apply my project experience and grow in real-world AI development.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="d-flex flex-wrap gap-3">
+          <a href="resume.html" class="btn-primary-custom">
+            <i class="fas fa-eye"></i> View Resume
+          </a>
+          <a href="assets/resume/srinivas_resume.docx" download class="btn-accent-custom" id="download-resume-btn">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="contact.html" class="btn-secondary-custom">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="hero-socials">
+          <a href="https://github.com/suresha-c-s" target="_blank" rel="noopener" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/suresha.c.s" target="_blank" rel="noopener" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:sureshcs2321@gmail.com" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Image -->
+      <div class="col-lg-6 text-center fade-up delay-2">
+        <div class="profile-img-wrap d-inline-block">
+          <div class="profile-img-bg"></div>
+          <img src="assets/images/profile.jpeg" alt="Suresha C.S — AI/ML Engineer" class="profile-img">
+        </div>
+
+        <!-- Stats -->
+        <div class="row g-3 mt-4 text-center justify-content-center">
+          <div class="col-4">
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 10px;">
+              <div class="stat-num" data-target="1" style="font-size:1.8rem;font-weight:800;color:var(--accent);font-family:'Fira Code',monospace;">0</div>
+              <div style="font-size:0.72rem;color:var(--muted);">Project</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 10px;">
+              <div class="stat-num" data-target="3" style="font-size:1.8rem;font-weight:800;color:var(--accent-2);font-family:'Fira Code',monospace;">0</div>
+              <div style="font-size:0.72rem;color:var(--muted);">Certs</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 10px;">
+              <div class="stat-num" data-target="5" style="font-size:1.8rem;font-weight:800;color:var(--highlight);font-family:'Fira Code',monospace;">0</div>
+              <div style="font-size:0.72rem;color:var(--muted);">Skills</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Highlights -->
+<section style="padding:60px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:rgba(17,17,17,0.4);">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-md-4 fade-up">
+        <div style="padding:20px;">
+          <i class="fas fa-brain mb-3" style="font-size:1.8rem;color:var(--accent);"></i>
+          <h5 style="font-size:0.95rem;margin-bottom:6px;">AI / ML</h5>
+          <p style="font-size:0.82rem;">NumPy · Pandas · Scikit-learn · Matplotlib · OpenCV</p>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up delay-1">
+        <div style="padding:20px;border-left:1px solid var(--border);border-right:1px solid var(--border);">
+          <i class="fas fa-microchip mb-3" style="font-size:1.8rem;color:var(--accent-2);"></i>
+          <h5 style="font-size:0.95rem;margin-bottom:6px;">IoT & Hardware</h5>
+          <p style="font-size:0.82rem;">Arduino · C++ · EEPROM · Fingerprint Sensors</p>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up delay-2">
+        <div style="padding:20px;">
+          <i class="fas fa-code mb-3" style="font-size:1.8rem;color:var(--highlight);"></i>
+          <h5 style="font-size:0.95rem;margin-bottom:6px;">Languages & Tools</h5>
+          <p style="font-size:0.82rem;">Python · SQL · C · Git · VS Code · Jupyter</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="footer-brand">&lt;SCS /&gt;</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy mb-0">&copy; 2026 Suresha C.S. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to Top -->
+<button id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

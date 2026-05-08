@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Suresha C.S Portfolio</title>
+  <meta name="description" content="View and download the resume of Suresha C.S — BCA student, AI/ML Engineer, Python and IoT Developer.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .resume-section-head {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #38BDF8;
+      border-bottom: 1.5px solid #e5e7eb;
+      padding-bottom: 5px;
+      margin: 22px 0 12px;
+    }
+    .resume-preview-inner h1 { color: #111; font-size: 1.7rem; font-weight: 800; margin-bottom: 4px; }
+    .resume-preview-inner h4 { color: #333; font-size: 0.82rem; font-weight: 500; margin-bottom: 2px; }
+    .resume-preview-inner p, .resume-preview-inner li { color: #444; font-size: 0.82rem; line-height: 1.7; }
+    .resume-preview-inner .contact-row { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.78rem; color: #555; margin-bottom: 4px; }
+    .resume-preview-inner .contact-row a { color: #38BDF8; }
+    .resume-preview-inner ul { padding-left: 16px; }
+    .resume-preview-inner li { margin-bottom: 3px; }
+    @media print {
+      body { background: #fff !important; }
+      .navbar, footer, #scrollTopBtn, .resume-toolbar, .page-hero { display: none !important; }
+      .resume-viewer { border: none !important; }
+      .resume-preview { padding: 0 !important; background: #fff !important; }
+      .resume-preview-inner { box-shadow: none !important; padding: 20px !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">&lt;SCS /&gt;</div>
+  <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">&lt;<span>SCS</span> /&gt;</a>
+    <button class="navbar-toggler navbar-dark border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link active" href="resume.html">Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-tag justify-content-center">Documents</div>
+    <h1 class="section-title">My <span class="accent">Resume</span></h1>
+    <div class="divider"></div>
+  </div>
+</div>
+
+<section class="section-pad" style="padding-top:20px;">
+  <div class="container">
+    <div class="resume-viewer fade-up">
+      <!-- Toolbar -->
+      <div class="resume-toolbar">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div style="width:10px;height:10px;border-radius:50%;background:#ef4444;"></div>
+          <div style="width:10px;height:10px;border-radius:50%;background:#f59e0b;"></div>
+          <div style="width:10px;height:10px;border-radius:50%;background:#22c55e;"></div>
+          <span style="font-family:'Fira Code',monospace;font-size:0.75rem;color:var(--muted);margin-left:8px;">suresha_resume.pdf</span>
+        </div>
+        <div class="d-flex gap-2">
+          <button onclick="window.print()" class="btn-secondary-custom" style="padding:7px 16px;font-size:0.8rem;">
+            <i class="fas fa-print"></i> Print
+          </button>
+          <a href="assets/resume/srinivas_resume.docx" download class="btn-primary-custom" style="padding:7px 16px;font-size:0.8rem;">
+            <i class="fas fa-download"></i> Download PDF
+          </a>
+        </div>
+      </div>
+
+      <!-- Resume Preview -->
+      <div class="resume-preview">
+        <div class="resume-preview-inner">
+
+          <!-- Header -->
+          <div style="text-align:center;margin-bottom:8px;">
+            <h1>Suresha C.S</h1>
+            <div class="contact-row" style="justify-content:center;">
+              <span><i class="fas fa-map-marker-alt" style="color:#38BDF8;margin-right:4px;"></i>Tiptur, Karnataka</span>
+              <a href="mailto:sureshcs2321@gmail.com"><i class="fas fa-envelope" style="margin-right:4px;"></i>sureshcs2321@gmail.com</a>
+              <span><i class="fas fa-phone" style="color:#38BDF8;margin-right:4px;"></i>9449102291</span>
+              <a href="https://github.com/suresha-c-s" target="_blank"><i class="fab fa-github" style="margin-right:4px;"></i>github.com/suresha-c-s</a>
+              <a href="https://linkedin.com/in/suresha.c.s" target="_blank"><i class="fab fa-linkedin" style="margin-right:4px;"></i>linkedin.com/in/suresha.c.s</a>
+            </div>
+          </div>
+
+          <!-- Objective -->
+          <div class="resume-section-head">Objective</div>
+          <p>Final-year BCA student with hands-on experience in Python, Machine Learning, and IoT systems. Seeking an entry-level AI/ML Engineer role where I can apply my project experience and grow in real-world AI development.</p>
+
+          <!-- Technical Skills -->
+          <div class="resume-section-head">Technical Skills</div>
+          <table style="width:100%;font-size:0.82rem;border-collapse:collapse;">
+            <tr><td style="padding:3px 0;width:130px;color:#555;font-weight:600;">Languages</td><td style="color:#333;">Python, SQL, C (basics)</td></tr>
+            <tr><td style="padding:3px 0;color:#555;font-weight:600;">AI / ML</td><td style="color:#333;">NumPy, Pandas, Scikit-learn, Matplotlib, OpenCV</td></tr>
+            <tr><td style="padding:3px 0;color:#555;font-weight:600;">Tools</td><td style="color:#333;">VS Code, Git, GitHub, Arduino IDE, Jupyter Notebook</td></tr>
+            <tr><td style="padding:3px 0;color:#555;font-weight:600;">Databases</td><td style="color:#333;">MySQL</td></tr>
+          </table>
+
+          <!-- Projects -->
+          <div class="resume-section-head">Projects</div>
+          <h4>Smart Biometric Seat Identification System &nbsp;<span style="font-weight:400;color:#888;">— IoT + Arduino &nbsp;(2024–2025)</span></h4>
+          <ul>
+            <li>Built a fingerprint-based seat detection system using Arduino UNO and R307 optical sensor</li>
+            <li>LED indicators mapped to each seat via Arduino EEPROM — no external database needed</li>
+            <li>Enrollment + verification phases implemented with Adafruit_Fingerprint library</li>
+            <li><strong>Tech used:</strong> Arduino, C++, SoftwareSerial, EEPROM, Active Buzzer</li>
+          </ul>
+
+          <!-- Internship / Experience -->
+          <div class="resume-section-head">Internship / Experience</div>
+          <h4>AIkshetra-Tech Solutions Pvt. Ltd. &nbsp;<span style="font-weight:400;color:#888;">April 2026 – Present</span></h4>
+          <ul>
+            <li>Undergoing hands-on training in AI/ML concepts and workflows</li>
+            <li>Gaining exposure to real-world AI project development</li>
+            <li>Learning industry practices under professional mentorship</li>
+          </ul>
+
+          <!-- Certifications -->
+          <div class="resume-section-head">Certifications</div>
+          <ul>
+            <li>Computer Basics — KEONICS (Karnataka government IT training body)</li>
+            <li>Python</li>
+            <li>Java</li>
+          </ul>
+
+          <!-- Education -->
+          <div class="resume-section-head">Education</div>
+          <h4>Bachelor of Computer Applications (BCA)</h4>
+          <p style="margin:2px 0;">Govt First Grade College, Tiptur &nbsp;—&nbsp; 2024–2025</p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="footer-brand">&lt;SCS /&gt;</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy mb-0">&copy; 2026 Suresha C.S. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
